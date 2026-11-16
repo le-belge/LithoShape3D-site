@@ -23,7 +23,7 @@ TXT = {
   nav=["Aperçu allumé", "Créations", "Comment ça marche", "Atouts", "Nouveautés", "FAQ"], nav_cta="Télécharger", menu="Menu",
   kicker="Pour Windows et Mac", h1="Vos photos, en <em>objets lumineux</em>.",
   lead="LithoShape3D transforme une photo en lithophanie, en sphère ou en horloge, prête à imprimer en 3D. Vous voyez le rendu <strong>allumé</strong> avant même de lancer l'impression.",
-  cta1="Télécharger", cta2="Demander une licence de test",
+  cta1="Télécharger", cta2="Licence : comment faire ?",
   ticks=["Aperçu allumé avant impression", "Calculs en local, pas dans le cloud", "Exports STL et 3MF"],
   off="Éteint", on="Allumé", hero_alt_off="Lithophanie éteinte : seulement du relief", hero_alt_on="La même lithophanie allumée : la photo apparaît",
   strip="Vos fichiers s'ouvrent dans les trancheurs courants", strip_chips=["Bambu Studio", "OrcaSlicer", "PrusaSlicer", "Cura"],
@@ -41,9 +41,6 @@ TXT = {
    ("sphere", "LithoSphere", "Une sphère qui s'allume", "Une ou plusieurs photos sur une sphère lumineuse, avec chapeau, rehausse et socle.",
     ["Montage de la sphère réglé dans l'Atelier photo : parts égales, selon les photos ou à la main, raccords, ordre des vignettes à glisser, bouton « Recommencer »", "Chapeaux, rehausse et socle à imprimer", "Aperçu allumé et vue éclatée pour l'assemblage ; chapeau et base en matière PLA satinée, couleur au choix pour l'aperçu"], "app-lithosphere", "lithosphere",
     "Capture du logiciel : LithoSphere", "Sphère lumineuse avec une photo"),
-   ("clock", "LithoClock", "Une horloge à votre image", "Une horloge réalisée à partir de votre photo : chiffres, boîtier et cadre.",
-    ["Chiffres clairs ou sombres", "En relief lumineux, ou à plat en plusieurs couleurs", "Boîtier et cadre inclus"], "app-lithoclock", "lithoclock",
-    "Capture du logiciel : LithoClock", "Horloge photo avec chiffres"),
    ("lamp", "Abat-jour", "Un abat-jour qui s'allume", "Une photo sur un cylindre complet à 360°, à poser sur une douille ou à suspendre.",
     ["Diamètre et hauteur au choix, douille E14, E27 ou sur mesure", "Version suspendue (douille en haut) avec photo dans le bon sens", "Plusieurs photos jointives à transition douce, bordure haut et bas"], "app-abatjour", "abatjour",
     "Capture du logiciel : abat-jour", "Abat-jour lumineux avec une photo")],
@@ -70,24 +67,24 @@ TXT = {
            "Fichiers STL jusqu'à deux fois plus légers, et finesse jusqu'à 0,1 mm par pixel",
            "Support KAPPLAKE avec passage du câble", "Refaire un support à la bonne taille : « Support seul » et « Mesurer un STL » à partir d'un fichier déjà imprimé",
            "Vous choisissez le nom de vos fichiers, et rien n'est écrasé sans confirmation"],
-  nw_note="La version 1.1.2 est disponible au téléchargement. La version 2.0, en bêta auprès des testeurs, apporte la LithoSphere avec « Ajustement intelligent » pour plusieurs photos (visages entiers, panorama tout autour). La bêta 2 ajoute l'adaptateur KAPPLAKE généré automatiquement, « Répéter la photo », l'épaisseur mini / maxi visible et un cylindre sans support. Les bêtas suivantes ajoutent trois chapeaux de Noël (bonnet, houx, flocon), une sphère complète sans vide (photo non déformée de face, mappemonde pôle à pôle, correction polaire) et un menu « Affichage 3D » pour les ordinateurs peu puissants. Les dernières bêtas font de l'Atelier photo le point de départ (préparation des photos, montage de la sphère, envoi vers le module), proposent un aperçu 3D plus réaliste (éclairage de studio, fonds de présentation au choix, chapeau et base de la LithoSphere en PLA satiné de couleur au choix) et une interface dont les textes ne sont plus coupés en fenêtre non agrandie, avec les fichiers SVG acceptés partout. Merci aux testeurs pour leurs retours.",
+  nw_note="La version 1.1.2 est disponible au téléchargement. La version 2.0 est en cours de test auprès d'un petit groupe de testeurs (bêta 8 du 15 novembre 2026) et apporte la LithoSphere avec « Ajustement intelligent » pour plusieurs photos (visages entiers, panorama tout autour). La bêta 2 ajoute l'adaptateur KAPPLAKE généré automatiquement, « Répéter la photo », l'épaisseur mini / maxi visible et un cylindre sans support. Les bêtas suivantes ajoutent trois chapeaux de Noël (bonnet, houx, flocon), une sphère complète sans vide (photo non déformée de face, mappemonde pôle à pôle, correction polaire) et un menu « Affichage 3D » pour les ordinateurs peu puissants. Les dernières bêtas font de l'Atelier photo le point de départ (préparation des photos, montage de la sphère, envoi vers le module), proposent un aperçu 3D plus réaliste (éclairage de studio, fonds de présentation au choix, chapeau et base de la LithoSphere en PLA satiné de couleur au choix) et une interface dont les textes ne sont plus coupés en fenêtre non agrandie, avec les fichiers SVG acceptés partout. Merci aux testeurs pour leurs retours.",
   s5_eye="Idées", s5_h="Ce que vous pouvez créer",
   ideas=[("Un cadeau qui s'allume", "Une photo transformée en objet unique, à offrir."), ("Un souvenir de famille", "Un moment à garder, sous un autre éclairage."),
          ("Une veilleuse sur mesure", "Une lumière douce, avec une image qui compte."), ("Une horloge personnalisée", "Votre photo, avec les heures dessus.")],
-  s6_eye="Télécharger", s6_h="Téléchargez LithoShape3D", s6_sub="L'aperçu est libre. Pour créer les fichiers d'impression, il faut une licence : une licence de test est disponible via le programme bêta.",
+  s6_eye="Télécharger", s6_h="Téléchargez LithoShape3D", s6_sub="L'aperçu est libre. Pour créer les fichiers d'impression, il faut une licence : la licence se demande par e-mail (voir la question « licence » plus bas).",
   dl_btn="Télécharger", dl=[("win", "Windows", "Windows 10 / 11", "Sur la page, prenez le fichier « Setup….exe » (environ 220 Mo)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "Sur la page, prenez le fichier « …macOS-AppleSilicon.zip » (environ 350 Mo)."), ("mac", "Mac Intel", "Processeurs Intel", "Sur la page, prenez le fichier « …macOS-Intel.zip » (environ 370 Mo).")],
   dl_note="Le logiciel n'est pas encore signé auprès de Microsoft et d'Apple : un avertissement s'affiche au premier lancement, c'est normal. <a href=\"" + GUIDE + "#installation\">Le guide explique comment l'autoriser en une minute.</a>",
-  dl_beta="Demander une licence de test",
+  dl_beta="Comment obtenir une licence ?",
   pro_h="Vous vendez vos créations ?", pro_p="La licence de test est réservée à un usage personnel. Une offre pour les professionnels (vente de pièces, boutique, marché) est en préparation : <a href=\"mailto:" + MAIL + "?subject=Offre%20pro%20LithoShape3D\">écrivez-nous</a> pour être prévenu à l'ouverture.",
   s7_h="Questions fréquentes", s7_sub="Une autre question ? <a href=\"mailto:" + MAIL + "\">Écrivez-nous</a>.",
   faq=[("Qu'est-ce qu'une lithophanie ?", "C'est une plaque imprimée en 3D dont l'épaisseur varie selon la photo : les zones épaisses laissent passer peu de lumière, les zones fines en laissent passer beaucoup. Éclairée par derrière, la photo apparaît."),
        ("Mes photos sont-elles envoyées sur internet ?", "Non. Les calculs se font sur votre ordinateur et vos photos n'en sortent pas. Seule l'activation de la licence contacte le serveur de licences (clé et identifiant d'appareil)."),
        ("Quels fichiers produit-il, et avec quelles imprimantes ?", "Des fichiers STL, et des 3MF multicolores pour le mode « À plat ». Ils s'ouvrent dans les trancheurs courants (Bambu Studio, OrcaSlicer, PrusaSlicer, Cura). Le logiciel ne pilote pas l'imprimante : c'est votre trancheur qui prépare l'impression."),
        ("Pourquoi un avertissement à l'installation ?", "Le logiciel n'est pas encore signé auprès de Microsoft et d'Apple. Windows (« Windows a protégé votre ordinateur ») et macOS demandent une confirmation au premier lancement. Le <a href=\"" + GUIDE + "#installation\">guide d'installation</a> montre les gestes à faire."),
-       ("Comment obtenir une licence ? Et si je perds ma clé ?", "Une licence de test est disponible via le <a href=\"" + BETA + "\">programme bêta</a>. Si vous perdez votre clé, la même page propose « Clé perdue ? ». Le code de support affiché dans « Aide → Licence » nous aide à retrouver votre licence."),
+       ("Comment obtenir une licence ? Et si je perds ma clé ?", "Pour obtenir une licence, <a href=\"mailto:" + MAIL + "\">écrivez-nous</a>. Si vous perdez votre clé, écrivez-nous aussi. Le code de support affiché dans « Aide → Licence » nous aide à retrouver votre licence."),
        ("Puis-je l'utiliser pour vendre mes créations ?", "La licence de test est réservée à un usage personnel et non commercial. Une offre pour les professionnels est en préparation : <a href=\"mailto:" + MAIL + "?subject=Offre%20pro%20LithoShape3D\">écrivez-nous</a> pour être prévenu à son ouverture.")],
   band_h="Prêt à voir votre photo s'allumer ?", band_sub="Téléchargez LithoShape3D et essayez avec une de vos photos.",
-  foot_links=[("Guide", GUIDE), ("Programme bêta", BETA), ("Versions", "https://github.com/le-belge/LithoShape3D-releases/releases")], contact="Contact", brand_tip="Un clic, c'est bien. Cinq, c'est mieux…", bulb_tip="Indice : cherchez l'interrupteur. Cinq clics sur le logo, ou un vieux code de console de jeu (↑ ↑ ↓ ↓ ← → ← → B A).", comment="Easter egg : 5 clics sur le logo, ou le code Konami. Chut.", made="Fièrement créé par <a href=\"https://www.facebook.com/PureNova3D/\" target=\"_blank\" rel=\"noopener\" title=\"Facebook\"><b>PureNova3D</b></a>, avec beaucoup de lumière et un peu trop de café."),
+  foot_links=[("Guide", GUIDE), ("Versions", "https://github.com/le-belge/LithoShape3D-releases/releases")], contact="Contact", brand_tip="Un clic, c'est bien. Cinq, c'est mieux…", bulb_tip="Indice : cherchez l'interrupteur. Cinq clics sur le logo, ou un vieux code de console de jeu (↑ ↑ ↓ ↓ ← → ← → B A).", comment="Easter egg : 5 clics sur le logo, ou le code Konami. Chut.", made="Fièrement créé par <a href=\"https://www.facebook.com/PureNova3D/\" target=\"_blank\" rel=\"noopener\" title=\"Facebook\"><b>PureNova3D</b></a>, avec beaucoup de lumière et un peu trop de café."),
  "en": dict(lang="en", home="../", other="../", other_label="FR", other_hl="fr", pre="../assets/",
   title="LithoShape3D — Turn your photos into glowing 3D-printed objects",
   desc="LithoShape3D turns your photos into lithophanes, light spheres and clocks, ready to 3D print. For Windows and Mac. Everything stays on your computer.",
@@ -95,7 +92,7 @@ TXT = {
   nav=["Lit preview", "Creations", "How it works", "Features", "What's new", "FAQ"], nav_cta="Download", menu="Menu",
   kicker="For Windows and Mac", h1="Your photos, as <em>glowing objects</em>.",
   lead="LithoShape3D turns a photo into a lithophane, a sphere or a clock, ready to 3D print. You see the <strong>lit</strong> result before you even start printing.",
-  cta1="Download", cta2="Request a test license",
+  cta1="Download", cta2="License: how?",
   ticks=["Lit preview before printing", "Runs locally, not in the cloud", "STL and 3MF exports"],
   off="Off", on="Lit", hero_alt_off="Unlit lithophane: only relief", hero_alt_on="The same lithophane, lit: the photo appears",
   strip="Your files open in common slicers", strip_chips=["Bambu Studio", "OrcaSlicer", "PrusaSlicer", "Cura"],
@@ -113,9 +110,6 @@ TXT = {
    ("sphere", "LithoSphere", "A sphere that lights up", "One or several photos on a glowing sphere, with cap, riser and base.",
     ["Sphere layout set in the Photo Studio: equal shares, based on the photos or by hand, seams, drag the thumbnails to change the order, “Start over” button", "Caps, riser and base to print", "Lit preview and exploded view for assembly; cap and base in satin PLA, with a colour of your choice for the preview"], "app-lithosphere", "lithosphere",
     "Software screenshot: LithoSphere", "Glowing sphere with a photo"),
-   ("clock", "LithoClock", "A clock in your image", "A clock made from your photo: numerals, case and frame.",
-    ["Light or dark numerals", "In glowing relief, or flat in several colors", "Case and frame included"], "app-lithoclock", "lithoclock",
-    "Software screenshot: LithoClock", "Photo clock with numerals"),
    ("lamp", "Lampshade", "A lampshade that lights up", "A photo on a full 360° cylinder, to sit on a socket or to hang.",
     ["Choose diameter and height; E14, E27 or custom socket", "Hanging version (socket on top) with the photo the right way up", "Several photos joined with a soft transition, top and bottom border"], "app-abatjour", "abatjour",
     "Software screenshot: lampshade", "Glowing lampshade with a photo")],
@@ -142,24 +136,24 @@ TXT = {
            "STL files up to twice as light, and detail down to 0.1 mm per pixel",
            "KAPPLAKE stand with a cable channel", "Rebuild a stand at the right size: “Stand only” and “Measure an STL” from an already printed file",
            "You choose your file names, and nothing is overwritten without confirmation"],
-  nw_note="Version 1.1.2 is available to download. Version 2.0, in beta with our testers, brings the LithoSphere with Smart Fit for several photos (whole faces, panorama all the way around). Beta 2 adds an automatically generated KAPPLAKE adapter, “Repeat the photo”, visible min / max thickness and a cylinder without support. The following betas add three Christmas caps (Santa hat, holly, snowflake), a full sphere without voids (undistorted photo from the front, world map pole to pole, polar correction) and a “3D display” menu for low-power computers. The latest betas make the Photo Studio the starting point (photo preparation, sphere layout, sending to the module), bring a more realistic 3D preview (studio lighting, a choice of presentation backdrops, LithoSphere cap and base in satin PLA with a colour of your choice) and an interface whose texts are never cut off in a non-maximised window, with SVG files accepted everywhere. Thanks to the testers for their feedback.",
+  nw_note="Version 1.1.2 is available to download. Version 2.0 is being tested by a small group of testers (beta 8, November 15, 2026) and brings the LithoSphere with Smart Fit for several photos (whole faces, panorama all the way around). Beta 2 adds an automatically generated KAPPLAKE adapter, “Repeat the photo”, visible min / max thickness and a cylinder without support. The following betas add three Christmas caps (Santa hat, holly, snowflake), a full sphere without voids (undistorted photo from the front, world map pole to pole, polar correction) and a “3D display” menu for low-power computers. The latest betas make the Photo Studio the starting point (photo preparation, sphere layout, sending to the module), bring a more realistic 3D preview (studio lighting, a choice of presentation backdrops, LithoSphere cap and base in satin PLA with a colour of your choice) and an interface whose texts are never cut off in a non-maximised window, with SVG files accepted everywhere. Thanks to the testers for their feedback.",
   s5_eye="Ideas", s5_h="What you can create",
   ideas=[("A gift that lights up", "A photo turned into a one-of-a-kind object, to give."), ("A family keepsake", "A moment to keep, under a different light."),
          ("A custom night light", "A soft light, with an image that matters."), ("A personalised clock", "Your photo, with the hours on it.")],
-  s6_eye="Download", s6_h="Download LithoShape3D", s6_sub="The preview is free. To create print files you need a license: a test license is available through the beta program.",
+  s6_eye="Download", s6_h="Download LithoShape3D", s6_sub="The preview is free. To create print files you need a license: license requests are made by e-mail (see the license question below).",
   dl_btn="Download", dl=[("win", "Windows", "Windows 10 / 11", "On the page, pick the “Setup….exe” file (about 220 MB)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "On the page, pick the “…macOS-AppleSilicon.zip” file (about 350 MB)."), ("mac", "Mac Intel", "Intel processors", "On the page, pick the “…macOS-Intel.zip” file (about 370 MB).")],
   dl_note="The software is not yet signed with Microsoft and Apple: a warning appears on first launch, this is expected. <a href=\"" + GUIDE + "#installation-en\">The guide explains how to allow it in one minute.</a>",
-  dl_beta="Request a test license",
+  dl_beta="How do I get a license?",
   pro_h="Do you sell your creations?", pro_p="The test license is for personal use only. An offer for professionals (selling parts, online shop, markets) is in the works: <a href=\"mailto:" + MAIL + "?subject=LithoShape3D%20pro%20offer\">write to us</a> to be notified when it opens.",
   s7_h="Frequently asked questions", s7_sub="Another question? <a href=\"mailto:" + MAIL + "\">Write to us</a>.",
   faq=[("What is a lithophane?", "A 3D-printed plate whose thickness varies with the photo: thick areas let little light through, thin areas let a lot through. Lit from behind, the photo appears."),
        ("Are my photos sent over the internet?", "No. Calculations run on your computer and your photos never leave it. Only license activation contacts the license server (key and device identifier)."),
        ("Which files does it produce, and with which printers?", "STL files, and multicolor 3MF for the “Flat” mode. They open in common slicers (Bambu Studio, OrcaSlicer, PrusaSlicer, Cura). The software does not drive the printer: your slicer prepares the print."),
        ("Why a warning during installation?", "The software is not yet signed with Microsoft and Apple. Windows (“Windows protected your PC”) and macOS ask for confirmation on first launch. The <a href=\"" + GUIDE + "#installation-en\">installation guide</a> shows what to do."),
-       ("How do I get a license? What if I lose my key?", "A test license is available through the <a href=\"" + BETA + "\">beta program</a>. If you lose your key, the same page offers “Lost your key?”. The support code shown in “Help → License” helps us find your license."),
+       ("How do I get a license? What if I lose my key?", "To get a license, <a href=\"mailto:" + MAIL + "\">write to us</a>. If you lose your key, write to us too. The support code shown in “Help → License” helps us find your license."),
        ("Can I sell my creations?", "The test license is for personal, non-commercial use. An offer for professionals is in the works: <a href=\"mailto:" + MAIL + "?subject=LithoShape3D%20pro%20offer\">write to us</a> to be notified when it opens.")],
   band_h="Ready to see your photo light up?", band_sub="Download LithoShape3D and try it with one of your photos.",
-  foot_links=[("Guide", GUIDE), ("Beta program", BETA), ("Releases", "https://github.com/le-belge/LithoShape3D-releases/releases")], contact="Contact", brand_tip="One click is nice. Five is better…", bulb_tip="Hint: look for the switch. Five clicks on the logo, or an old video-game code (↑ ↑ ↓ ↓ ← → ← → B A).", comment="Easter egg: 5 clicks on the logo, or the Konami code. Shh.", made="Proudly made by <a href=\"https://www.facebook.com/PureNova3D/\" target=\"_blank\" rel=\"noopener\" title=\"Facebook\"><b>PureNova3D</b></a>, with plenty of light and a bit too much coffee."),
+  foot_links=[("Guide", GUIDE), ("Releases", "https://github.com/le-belge/LithoShape3D-releases/releases")], contact="Contact", brand_tip="One click is nice. Five is better…", bulb_tip="Hint: look for the switch. Five clicks on the logo, or an old video-game code (↑ ↑ ↓ ↓ ← → ← → B A).", comment="Easter egg: 5 clicks on the logo, or the Konami code. Shh.", made="Proudly made by <a href=\"https://www.facebook.com/PureNova3D/\" target=\"_blank\" rel=\"noopener\" title=\"Facebook\"><b>PureNova3D</b></a>, with plenty of light and a bit too much coffee."),
 }
 
 OS_ICONS = {
@@ -277,7 +271,7 @@ def page(t):
     <div class="kicker">{t["kicker"]}</div>
     <h1>{t["h1"]}</h1>
     <p class="lead">{t["lead"]}</p>
-    <div class="cta"><a class="btn" href="#telecharger">{t["cta1"]}</a><a class="btn ghost" href="{BETA}">{t["cta2"]}</a></div>
+    <div class="cta"><a class="btn" href="#telecharger">{t["cta1"]}</a><a class="btn ghost" href="#faq">{t["cta2"]}</a></div>
     <ul class="ticks">{ticks}</ul>
   </div>
   <div class="stage"><div class="halo"></div>
@@ -335,7 +329,7 @@ def page(t):
   <div class="rv"><div class="eyebrow">{t["s6_eye"]}</div><h2>{t["s6_h"]}</h2><p class="sub">{t["s6_sub"]}</p></div>
   <div class="dl">{dl}</div>
   <p class="rv" style="color:var(--muted);font-size:15px;margin:30px auto 0;max-width:680px">{t["dl_note"]}</p>
-  <p class="rv" style="margin-top:22px"><a class="btn ghost" href="{BETA}">{t["dl_beta"]}</a></p>
+  <p class="rv" style="margin-top:22px"><a class="btn ghost" href="#faq">{t["dl_beta"]}</a></p>
   <div class="pro rv"><b>{t["pro_h"]}</b><span>{t["pro_p"]}</span></div>
 </div></section>
 
