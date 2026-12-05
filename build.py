@@ -3,7 +3,7 @@
 import os, re, hashlib
 V = hashlib.md5(b"".join(open(f, "rb").read() for f in ("assets/css/site.css", "assets/js/site.js"))).hexdigest()[:8]
 
-REL = "https://github.com/le-belge/LithoShape3D-releases/releases/latest"
+REL = "https://github.com/le-belge/LithoShape3D-releases/releases/tag/v2.0.0-beta9"
 GUIDE = "https://le-belge.github.io/LithoShape3D-releases/guide/"
 BETA = "https://le-belge.github.io/LithoShape3D-releases/beta/"
 MAIL = "purenova3d@free.fr"
@@ -59,13 +59,13 @@ TXT = {
   nw_now_h="Dans la 2.0 « Aurora » (bêta 9)", nw_soon_h="Bientôt",
   nw_now=["Un nouveau LithoShape3D : un seul Atelier pour la plaque, l'arc, la sphère et l'horloge", "Le retour de l'horloge : ronde, carrée ou logo, montage « Clipsé » ou « Collé »", "Atelier : cadres sur les visages, agrandissement et détourage par IA locale, photo d'exemple", "Aperçu 3D allumé, zoom à la molette et vue éclatée", "Export STL, 3MF ou projet Bambu Studio avec les réglages", "Démarrage sans blocage, bouton « Recommencer », projets à enregistrer et rouvrir"],
   nw_soon=["Abat-jour", "Porte-clés", "Version couleurs « À plat » (2 à 4 filaments, AMS)", "Outils de la plaque : « Mesurer un STL » et reprendre une fiche"],
-  nw_note="La version officielle à télécharger reste la 1.1.2, avec l'ancienne interface. La 2.0 « Aurora » présentée sur cette page est en test auprès d'un petit groupe de testeurs (bêta 9 du 5 décembre 2026) : <a href=\"" + BETA + "\">programme bêta</a>. Merci aux testeurs pour leurs retours.",
+  nw_note="La 2.0 « Aurora » (bêta 9 du 5 décembre 2026) est la version de référence : c'est elle que vous téléchargez ici. L'ancienne 1.1.2 reste disponible sur la page « Versions ». Pour la licence de test : <a href=\"" + BETA + "\">programme bêta</a>. Merci aux testeurs pour leurs retours.",
   s5_eye="Idées", s5_h="Ce que vous pouvez créer",
   ideas=[("Un cadeau qui s'allume", "Une photo transformée en objet unique, à offrir."), ("Un souvenir de famille", "Un moment à garder, sous un autre éclairage."),
          ("Une veilleuse sur mesure", "Une lumière douce, avec une image qui compte."), ("Une horloge personnalisée", "Votre photo, avec les heures dessus.")],
   s6_eye="Télécharger", s6_h="Téléchargez LithoShape3D", s6_sub="L'aperçu est libre. Pour créer les fichiers d'impression, il faut une licence : la licence se demande par e-mail (voir la question « licence » plus bas).",
-  dl_btn="Télécharger", dl=[("win", "Windows", "Windows 10 / 11", "Sur la page, prenez le fichier « Setup….exe » (environ 220 Mo)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "Sur la page, prenez le fichier « …macOS-AppleSilicon.zip » (environ 350 Mo)."), ("mac", "Mac Intel", "Processeurs Intel", "Sur la page, prenez le fichier « …macOS-Intel.zip » (environ 370 Mo).")],
-  dl_note="Le logiciel n'est pas encore signé auprès de Microsoft et d'Apple : un avertissement s'affiche au premier lancement, c'est normal. <a href=\"" + GUIDE + "#installation\">Le guide explique comment l'autoriser en une minute.</a>",
+  dl_btn="Télécharger", dl=[("win", "Windows", "Windows 10 / 11", "Sur la page, prenez le fichier « Setup….exe » (environ 220 Mo)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "Sur la page, prenez le fichier « …macOS-AppleSilicon.zip » (environ 350 Mo)."), ("mac", "Mac Intel", "Processeurs Intel", "Sur la page, prenez le fichier « …macOS-Intel.zip » (environ 360 Mo).")],
+  dl_note="Le logiciel n'est pas encore signé auprès de Microsoft et d'Apple : un avertissement s'affiche au premier lancement, c'est normal. Windows : version pas encore testée par nos soins, vos retours sont les bienvenus. <a href=\"" + GUIDE + "#installation\">Le guide explique comment l'autoriser en une minute.</a>",
   dl_beta="Comment obtenir une licence ?",
   pro_h="Vous vendez vos créations ?", pro_p="La licence de test est réservée à un usage personnel. Une offre pour les professionnels (vente de pièces, boutique, marché) est en préparation : <a href=\"mailto:" + MAIL + "?subject=Offre%20pro%20LithoShape3D\">écrivez-nous</a> pour être prévenu à l'ouverture.",
   s7_h="Questions fréquentes", s7_sub="Une autre question ? <a href=\"mailto:" + MAIL + "\">Écrivez-nous</a>.",
@@ -120,13 +120,13 @@ TXT = {
   nw_now_h="In 2.0 “Aurora” (beta 9)", nw_soon_h="Coming soon",
   nw_now=["A new LithoShape3D: one Workshop for the flat plate, the arc, the sphere and the clock", "The clock is back: round, square or logo, “Clip-on” or “Glued” mount", "Workshop: frames on faces, upscaling and background removal with local AI, sample photo", "Lit 3D preview, mouse-wheel zoom and exploded view", "STL, 3MF or Bambu Studio project export with the settings", "Start-up without freezing, “Start over” button, projects to save and reopen"],
   nw_soon=["Lampshade", "Keyring", "“Flat” colour version (2 to 4 filaments, AMS)", "Plate tools: “Measure an STL” and reuse a settings sheet"],
-  nw_note="The official version to download is still 1.1.2, with the previous interface. Version 2.0 “Aurora” shown on this page is being tested by a small group of testers (beta 9, December 5, 2026): <a href=\"" + BETA + "\">beta program</a>. Thanks to the testers for their feedback.",
+  nw_note="Version 2.0 “Aurora” (beta 9, December 5, 2026) is the reference version: it is the one you download here. The previous 1.1.2 is still available on the “Releases” page. For the test license: <a href=\"" + BETA + "\">beta program</a>. Thanks to the testers for their feedback.",
   s5_eye="Ideas", s5_h="What you can create",
   ideas=[("A gift that lights up", "A photo turned into a one-of-a-kind object, to give."), ("A family keepsake", "A moment to keep, under a different light."),
          ("A custom night light", "A soft light, with an image that matters."), ("A personalised clock", "Your photo, with the hours on it.")],
   s6_eye="Download", s6_h="Download LithoShape3D", s6_sub="The preview is free. To create print files you need a license: license requests are made by e-mail (see the license question below).",
-  dl_btn="Download", dl=[("win", "Windows", "Windows 10 / 11", "On the page, pick the “Setup….exe” file (about 220 MB)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "On the page, pick the “…macOS-AppleSilicon.zip” file (about 350 MB)."), ("mac", "Mac Intel", "Intel processors", "On the page, pick the “…macOS-Intel.zip” file (about 370 MB).")],
-  dl_note="The software is not yet signed with Microsoft and Apple: a warning appears on first launch, this is expected. <a href=\"" + GUIDE + "#installation-en\">The guide explains how to allow it in one minute.</a>",
+  dl_btn="Download", dl=[("win", "Windows", "Windows 10 / 11", "On the page, pick the “Setup….exe” file (about 220 MB)."), ("chip", "Mac Apple Silicon", "M1, M2, M3, M4", "On the page, pick the “…macOS-AppleSilicon.zip” file (about 350 MB)."), ("mac", "Mac Intel", "Intel processors", "On the page, pick the “…macOS-Intel.zip” file (about 360 MB).")],
+  dl_note="The software is not yet signed with Microsoft and Apple: a warning appears on first launch, this is expected. Windows: not tested by us yet, feedback welcome. <a href=\"" + GUIDE + "#installation-en\">The guide explains how to allow it in one minute.</a>",
   dl_beta="How do I get a license?",
   pro_h="Do you sell your creations?", pro_p="The test license is for personal use only. An offer for professionals (selling parts, online shop, markets) is in the works: <a href=\"mailto:" + MAIL + "?subject=LithoShape3D%20pro%20offer\">write to us</a> to be notified when it opens.",
   s7_h="Frequently asked questions", s7_sub="Another question? <a href=\"mailto:" + MAIL + "\">Write to us</a>.",
