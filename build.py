@@ -33,20 +33,17 @@ TXT = {
   facts=[("1", "Épaisseur variable", "Les zones sombres de la photo sont plus épaisses, les zones claires plus minces."),
          ("2", "La lumière fait le reste", "Derrière la pièce, une source de lumière traverse le plastique : l'image apparaît."),
          ("3", "Vous voyez avant d'imprimer", "Le bouton « Allumé » du logiciel simule ce rendu sur votre écran.")],
-  s2_eye="Créations", s2_h="Quatre créations, un seul logiciel", s2_sub="Chargez une photo, choisissez la forme, ajustez : le logiciel s'occupe de la géométrie.",
+  s2_eye="Créations", s2_h="Trois créations, un seul logiciel", s2_sub="Chargez une photo, choisissez la forme, ajustez : le logiciel s'occupe de la géométrie.",
   tabs=[
    ("litho", "Lithophanie", "Le panneau lumineux classique", "Une photo sur un panneau plat ou courbe, avec un support d'éclairage si vous le souhaitez.",
-    ["Plate, arc doux, arc standard, arc large, demi-cylindre ou abat-jour", "Cadre autour de la photo, cadrage, zoom et rotation de l'image", "Support d'éclairage imprimable (Bambu Lab Lamp Kit 001 ou IKEA KAPPLAKE)"], "app-lithophanie", "lithophanie",
+    ["Plate, arc doux, arc standard, arc large, ou demi-cylindre", "Cadre autour de la photo, cadrage, zoom et rotation de l'image", "Support d'éclairage imprimable (Bambu Lab Lamp Kit 001 ou IKEA KAPPLAKE)"], "app-lithophanie", "lithophanie",
     "Capture du logiciel : lithophanie et aperçu 3D", "Lithophanie lumineuse"),
    ("sphere", "LithoSphere", "Une sphère qui s'allume", "Une ou plusieurs photos sur une sphère lumineuse, avec chapeau, rehausse et socle.",
     ["Montage de la sphère réglé dans l'Atelier photo : parts égales, selon les photos ou à la main, raccords, ordre des vignettes à glisser, bouton « Recommencer »", "Chapeaux, rehausse et socle à imprimer", "Aperçu allumé et vue éclatée pour l'assemblage ; chapeau et base en matière PLA satinée, couleur au choix pour l'aperçu"], "app-lithosphere", "lithosphere",
     "Capture du logiciel : LithoSphere", "Sphère lumineuse avec une photo"),
    ("clock", "LithoClock", "Une horloge à votre image", "Une horloge réalisée à partir de votre photo : ronde, carrée ou à la forme d'un logo, avec boîtier et cadre.",
     ["Montage « Clipsé » : cadre démontable, boîtier imprimable sans support ; ou montage « Collé »", "Ronde, carrée ou à la forme de votre logo", "Boîtier et cadre inclus ; message si l'axe du mécanisme est trop court"], "app-lithoclock", "lithoclock",
-    "Capture du logiciel : LithoClock", "Horloge photo avec chiffres"),
-   ("lamp", "Abat-jour", "Un abat-jour qui s'allume", "Une photo sur un cylindre complet à 360°, à poser sur une douille ou à suspendre.",
-    ["Diamètre et hauteur au choix, douille E14, E27 ou sur mesure", "Version suspendue (douille en haut) avec photo dans le bon sens", "Plusieurs photos jointives à transition douce, bordure haut et bas"], "app-abatjour", "abatjour",
-    "Capture du logiciel : abat-jour", "Abat-jour lumineux avec une photo")],
+    "Capture du logiciel : LithoClock", "Horloge photo avec chiffres")],
   s3_eye="Simple", s3_h="De la photo au fichier d'impression", s3_sub="Trois étapes, sans réglage compliqué : le logiciel propose des valeurs recommandées.",
   steps=[("Préparez vos photos dans l'Atelier photo", "JPG, PNG ou SVG. L'Atelier photo est le point de départ : recadrage automatique (visages gardés), niveaux, netteté, agrandissement, et fond uni automatique pour les logos. Le détourage automatique est disponible (modèle téléchargé une seule fois)."),
          ("Envoyez vers un module et regardez", "Pour une sphère, vous assemblez d'abord vos photos dans l'Atelier, puis vous envoyez le résultat vers LithoFlat, LithoSphere ou LithoTag. Forme, dimensions, épaisseur : l'aperçu 3D se met à jour, avec le bouton « Allumé » pour voir le rendu éclairé."),
@@ -105,20 +102,17 @@ TXT = {
   facts=[("1", "Variable thickness", "Dark areas of the photo are thicker, light areas are thinner."),
          ("2", "Light does the rest", "A light source behind the piece shines through the plastic: the image appears."),
          ("3", "See it before printing", "The “Lit” button in the software simulates this result on your screen.")],
-  s2_eye="Creations", s2_h="Four creations, one software", s2_sub="Load a photo, pick a shape, adjust: the software handles the geometry.",
+  s2_eye="Creations", s2_h="Three creations, one software", s2_sub="Load a photo, pick a shape, adjust: the software handles the geometry.",
   tabs=[
    ("litho", "Lithophane", "The classic glowing panel", "A photo on a flat or curved panel, with a lighting stand if you wish.",
-    ["Flat, soft arc, standard arc, wide arc, half-cylinder or lampshade", "Frame around the photo, crop, zoom and rotate the image", "Printable lighting stand (Bambu Lab Lamp Kit 001 or IKEA KAPPLAKE)"], "app-lithophanie", "lithophanie",
+    ["Flat, soft arc, standard arc, wide arc, or half-cylinder", "Frame around the photo, crop, zoom and rotate the image", "Printable lighting stand (Bambu Lab Lamp Kit 001 or IKEA KAPPLAKE)"], "app-lithophanie", "lithophanie",
     "Software screenshot: lithophane and 3D preview", "Glowing lithophane"),
    ("sphere", "LithoSphere", "A sphere that lights up", "One or several photos on a glowing sphere, with cap, riser and base.",
     ["Sphere layout set in the Photo Studio: equal shares, based on the photos or by hand, seams, drag the thumbnails to change the order, “Start over” button", "Caps, riser and base to print", "Lit preview and exploded view for assembly; cap and base in satin PLA, with a colour of your choice for the preview"], "app-lithosphere", "lithosphere",
     "Software screenshot: LithoSphere", "Glowing sphere with a photo"),
    ("clock", "LithoClock", "A clock in your image", "A clock made from your photo: round, square or shaped like a logo, with case and frame.",
     ["“Clip-on” mount: removable frame, support-free printable case; or “Glued” mount", "Round, square or shaped like your logo", "Case and frame included; a message warns if the movement shaft is too short"], "app-lithoclock", "lithoclock",
-    "Software screenshot: LithoClock", "Photo clock with numerals"),
-   ("lamp", "Lampshade", "A lampshade that lights up", "A photo on a full 360° cylinder, to sit on a socket or to hang.",
-    ["Choose diameter and height; E14, E27 or custom socket", "Hanging version (socket on top) with the photo the right way up", "Several photos joined with a soft transition, top and bottom border"], "app-abatjour", "abatjour",
-    "Software screenshot: lampshade", "Glowing lampshade with a photo")],
+    "Software screenshot: LithoClock", "Photo clock with numerals")],
   s3_eye="Simple", s3_h="From photo to print file", s3_sub="Three steps, no complicated settings: the software suggests recommended values.",
   steps=[("Prepare your photos in the Photo Studio", "JPG, PNG or SVG. The Photo Studio (Atelier photo) is the starting point: automatic crop (faces kept), levels, sharpness, upscaling, and an automatic plain background for logos. Automatic background removal is available (model downloaded once)."),
          ("Send to a module and look", "For a sphere, you first assemble your photos in the Studio, then send the result to LithoFlat, LithoSphere or LithoTag. Shape, size, thickness: the 3D preview updates, with the “Lit” button to see the backlit result."),
@@ -239,7 +233,7 @@ def page(t):
         li = "".join(f"<li>{x}</li>" for x in lis)
         panels += (f'<div class="panel{" on" if i == 0 else ""}" id="p-{k}" role="tabpanel" aria-labelledby="t-{k}"><div><h3>{h3}</h3><p>{p}</p><ul>{li}</ul>'
                    f'<a class="btn small" href="#telecharger">{t["nav_cta"]}</a></div><div class="shot"><div class="win"><div class="tb"><i></i><i></i><i></i></div>'
-                   f'{pic_(shot, alt1, 1600, 1004)}</div><div class="prod">{pic_(prod, alt2, 960, 620)}</div></div></div>')
+                   f'{pic_(shot, alt1, 1600, 982)}</div><div class="prod">{pic_(prod, alt2, 960, 620)}</div></div></div>')
     steps = "".join(f'<div class="step rv d{i+1}" data-n="{i+1}">{ICONS[i]}<h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(t["steps"]))
     ideas = "".join(f'<div class="idea rv d{i%3+1}"><b>{h}</b><span>{p}</span></div>' for i, (h, p) in enumerate(t["ideas"]))
     dl = "".join(f'<div class="card rv d{i+1}"><div class="os">{OS_ICONS[o]}</div><h3>{n}</h3><p>{s}</p><a class="btn small" href="{REL}">{t["dl_btn"]}</a><small class="hint">{h}</small></div>' for i, (o, n, s, h) in enumerate(t["dl"]))
@@ -314,7 +308,7 @@ def page(t):
 <section id="atouts" class="alt"><div class="wrap">
   <div class="rv"><div class="eyebrow">{t["s4_eye"]}</div><h2>{t["s4_h"]}</h2><p class="sub">{t["s4_sub"]}</p></div>
   <div class="bento">
-    <div class="bx b-lg rv"><div class="ic">◐</div><h4>{t["b1"][0]}</h4><p>{t["b1"][1]}</p>{pic_("app-lithophanie", t["b1_alt"], 1600, 1004)}</div>
+    <div class="bx b-lg rv"><div class="ic">◐</div><h4>{t["b1"][0]}</h4><p>{t["b1"][1]}</p>{pic_("app-lithophanie", t["b1_alt"], 1600, 982)}</div>
     {b("b2", "▦", "b-md")}{b("b3", "✓", "b-md")}{b("b4", "⌂", "b-sm")}{b("b5", "⬚", "b-sm")}{b("b6", "?", "b-sm")}
   </div>
 </div></section>
