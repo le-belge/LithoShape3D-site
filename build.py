@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genere index.html (FR) et en/index.html (EN) a partir d'un seul gabarit. Usage : python3 build.py"""
 import os, re, hashlib
-V = hashlib.md5(b"".join(open(f, "rb").read() for f in ("assets/css/site.css", "assets/js/site.js"))).hexdigest()[:8]
+V = hashlib.md5(b"".join(open(f, "rb").read() for f in ("assets/css/site.css", "assets/css/aurora.css", "assets/js/site.js"))).hexdigest()[:8]
 
 REL = "https://github.com/le-belge/LithoShape3D-releases/releases/tag/v2.0.0-beta9"
 GUIDE = "https://le-belge.github.io/LithoShape3D-releases/guide/"
@@ -21,7 +21,7 @@ TXT = {
   desc="LithoShape3D crée des lithophanies, des sphères lumineuses et des horloges à partir de vos photos, prêtes à imprimer en 3D. Pour Windows et Mac. Tout reste sur votre ordinateur.",
   og="LithoShape3D — vos photos en objets lumineux", skip="Aller au contenu",
   nav=["Aperçu allumé", "Créations", "Comment ça marche", "Atouts", "Nouveautés", "FAQ"], nav_cta="Télécharger", menu="Menu",
-  kicker="Pour Windows et Mac", h1="Vos photos, en <em>objets lumineux</em>.",
+  tagline="Illuminez vos souvenirs", kicker="Pour Windows et Mac", h1="Vos photos, en <em>objets lumineux</em>.",
   lead="LithoShape3D transforme une photo en lithophanie, en sphère ou en horloge, prête à imprimer en 3D. Vous voyez le rendu <strong>allumé</strong> avant même de lancer l'impression.",
   cta1="Télécharger", cta2="Licence : comment faire ?",
   ticks=["Aperçu allumé avant impression", "Calculs en local, pas dans le cloud", "Exports STL et 3MF"],
@@ -82,7 +82,7 @@ TXT = {
   desc="LithoShape3D turns your photos into lithophanes, light spheres and clocks, ready to 3D print. For Windows and Mac. Everything stays on your computer.",
   og="LithoShape3D — your photos as glowing objects", skip="Skip to content",
   nav=["Lit preview", "Creations", "How it works", "Features", "What's new", "FAQ"], nav_cta="Download", menu="Menu",
-  kicker="For Windows and Mac", h1="Your photos, as <em>glowing objects</em>.",
+  tagline="Illuminate your memories", kicker="For Windows and Mac", h1="Your photos, as <em>glowing objects</em>.",
   lead="LithoShape3D turns a photo into a lithophane, a sphere or a clock, ready to 3D print. You see the <strong>lit</strong> result before you even start printing.",
   cta1="Download", cta2="License: how?",
   ticks=["Lit preview before printing", "Runs locally, not in the cloud", "STL and 3MF exports"],
@@ -194,11 +194,11 @@ def doc_page(lang, kind):
 <title>{title} — LithoShape3D</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b0e14">
-<link rel="icon" href="{P}img/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{P}css/site.css?v={V}">
+<link rel="icon" href="{P}img/favicon-ls3d.png" type="image/png">
+<link rel="stylesheet" href="{P}css/site.css?v={V}"><link rel="stylesheet" href="{P}css/aurora.css?v={V}">
 </head>
 <body>
-<header class="top"><div class="wrap bar"><a class="brand" href="{t["home"]}"><img src="{P}img/logo.svg" alt="" width="32" height="32"><b>Litho<span>Shape3D</span></b></a><nav class="main docnav"><a href="{t["home"]}">{d["back"]}</a></nav></div></header>
+<header class="top"><div class="wrap bar"><a class="brand" href="{t["home"]}"><img src="{P}img/logo-ls3d.png" alt="" width="32" height="32"><b>Litho<span>Shape3D</span></b></a><nav class="main docnav"><a href="{t["home"]}">{d["back"]}</a></nav></div></header>
 <main id="main" class="doc wrap"><h1>{title}</h1>{body}</main>
 <footer><div class="wrap row"><div>© {2026} LithoShape3D</div><div>{" · ".join(f'<a href="{u}">{l}</a>' for l, u in d["foot"])}</div></div></footer>
 </body>
@@ -236,22 +236,23 @@ def page(t):
 <meta name="theme-color" content="#0b0e14">
 <meta property="og:type" content="website"><meta property="og:title" content="{t["og"]}"><meta property="og:description" content="{t["desc"]}">
 <meta property="og:image" content="{P}img/og.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{P}img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="{P}img/favicon-ls3d.png" type="image/png">
 <link rel="alternate" hreflang="{t["other_hl"]}" href="{t["other"]}">
 <link rel="preload" href="{P}fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{P}css/site.css?v={V}">
+<link rel="stylesheet" href="{P}css/site.css?v={V}"><link rel="stylesheet" href="{P}css/aurora.css?v={V}">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LithoShape3D","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS","description":"{t["desc"]}"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">{t["skip"]}</a>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="#" title="{t["brand_tip"]}"><img src="{P}img/logo.svg" alt="" width="32" height="32"><b>Litho<span>Shape3D</span></b></a>
+  <a class="brand" href="#" title="{t["brand_tip"]}"><img src="{P}img/logo-ls3d.png" alt="" width="32" height="32"><b>Litho<span>Shape3D</span></b></a>
   <button class="burger" aria-label="{t["menu"]}" aria-expanded="false">{t["menu"]}</button>
   <nav class="main" aria-label="Navigation">{nav}<a class="nav-cta" href="#telecharger">{t["nav_cta"]}</a><a class="lang" href="{t["other"]}" hreflang="{t["other_hl"]}">{t["other_label"]}</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap grid">
   <div>
+    <p class="neon">{t["tagline"]}</p>
     <div class="kicker">{t["kicker"]}</div>
     <h1>{t["h1"]}</h1>
     <p class="lead">{t["lead"]}</p>
