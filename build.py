@@ -3,7 +3,7 @@
 import os, re, hashlib
 V = hashlib.md5(b"".join(open(f, "rb").read() for f in ("assets/css/site.css", "assets/css/aurora.css", "assets/js/site.js"))).hexdigest()[:8]
 
-REL = "https://github.com/le-belge/LithoShape3D-releases/releases/tag/v2.0.0-beta9"
+REL = "https://github.com/le-belge/LithoShape3D-releases/releases/tag/v2.0.0-beta10"
 GUIDE = "https://le-belge.github.io/LithoShape3D-releases/guide/"
 BETA = "https://le-belge.github.io/LithoShape3D-releases/beta/"
 MAIL = "purenova3d@free.fr"
@@ -56,10 +56,10 @@ TXT = {
   b5=("Windows et Mac", "Windows 10/11, macOS Apple Silicon et Intel. Interface en français et en anglais."),
   b6=("Un guide pas à pas", "Installation et mode d'emploi en ligne, toujours à jour."),
   nw_eye="Nouveautés", nw_h="Ce qui est là, et ce qui arrive", nw_sub="Le logiciel évolue avec les retours de ses testeurs.",
-  nw_now_h="Dans la 2.0 « Aurora » (bêta 9)", nw_soon_h="Bientôt",
+  nw_now_h="Dans la 2.0 « Aurora » (bêta 10)", nw_soon_h="Bientôt",
   nw_now=["Un nouveau LithoShape3D : un seul Atelier pour la plaque, l'arc, la sphère et l'horloge", "Le retour de l'horloge : ronde, carrée ou logo, montage « Clipsé » ou « Collé »", "Atelier : cadres sur les visages, agrandissement et détourage par IA locale, photo d'exemple", "Aperçu 3D allumé, zoom à la molette et vue éclatée", "Export STL, 3MF ou projet Bambu Studio avec les réglages", "Démarrage sans blocage, bouton « Recommencer », projets à enregistrer et rouvrir"],
   nw_soon=["Abat-jour", "Porte-clés", "Version couleurs « À plat » (2 à 4 filaments, AMS)", "Outils de la plaque : « Mesurer un STL » et reprendre une fiche"],
-  nw_note="La 2.0 « Aurora » (bêta 9 du 5 décembre 2026) est la version de référence : c'est elle que vous téléchargez ici. L'ancienne 1.1.2 reste disponible sur la page « Versions ». Pour la licence de test : <a href=\"" + BETA + "\">programme bêta</a>. Merci aux testeurs pour leurs retours.",
+  nw_note="La 2.0 « Aurora » (bêta 10 du 5 décembre 2026) est la version de référence : c'est elle que vous téléchargez ici. L'ancienne 1.1.2 reste disponible sur la page « Versions ». Pour la licence de test : <a href=\"" + BETA + "\">programme bêta</a>. Merci aux testeurs pour leurs retours.",
   s5_eye="Idées", s5_h="Ce que vous pouvez créer",
   ideas=[("Un cadeau qui s'allume", "Une photo transformée en objet unique, à offrir."), ("Un souvenir de famille", "Un moment à garder, sous un autre éclairage."),
          ("Une veilleuse sur mesure", "Une lumière douce, avec une image qui compte."), ("Une horloge personnalisée", "Votre photo, avec les heures dessus.")],
@@ -117,10 +117,10 @@ TXT = {
   b5=("Windows and Mac", "Windows 10/11, macOS Apple Silicon and Intel. Interface in French and English."),
   b6=("A step-by-step guide", "Online installation and user guide, always up to date."),
   nw_eye="What's new", nw_h="What's here, and what's coming", nw_sub="The software evolves with feedback from its testers.",
-  nw_now_h="In 2.0 “Aurora” (beta 9)", nw_soon_h="Coming soon",
+  nw_now_h="In 2.0 “Aurora” (beta 10)", nw_soon_h="Coming soon",
   nw_now=["A new LithoShape3D: one Workshop for the flat plate, the arc, the sphere and the clock", "The clock is back: round, square or logo, “Clip-on” or “Glued” mount", "Workshop: frames on faces, upscaling and background removal with local AI, sample photo", "Lit 3D preview, mouse-wheel zoom and exploded view", "STL, 3MF or Bambu Studio project export with the settings", "Start-up without freezing, “Start over” button, projects to save and reopen"],
   nw_soon=["Lampshade", "Keyring", "“Flat” colour version (2 to 4 filaments, AMS)", "Plate tools: “Measure an STL” and reuse a settings sheet"],
-  nw_note="Version 2.0 “Aurora” (beta 9, December 5, 2026) is the reference version: it is the one you download here. The previous 1.1.2 is still available on the “Releases” page. For the test license: <a href=\"" + BETA + "\">beta program</a>. Thanks to the testers for their feedback.",
+  nw_note="Version 2.0 “Aurora” (beta 10, December 5, 2026) is the reference version: it is the one you download here. The previous 1.1.2 is still available on the “Releases” page. For the test license: <a href=\"" + BETA + "\">beta program</a>. Thanks to the testers for their feedback.",
   s5_eye="Ideas", s5_h="What you can create",
   ideas=[("A gift that lights up", "A photo turned into a one-of-a-kind object, to give."), ("A family keepsake", "A moment to keep, under a different light."),
          ("A custom night light", "A soft light, with an image that matters."), ("A personalised clock", "Your photo, with the hours on it.")],
