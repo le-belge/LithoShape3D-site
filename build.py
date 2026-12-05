@@ -21,7 +21,7 @@ TXT = {
   desc="LithoShape3D crée des lithophanies, des sphères lumineuses et des horloges à partir de vos photos, prêtes à imprimer en 3D. Pour Windows et Mac. Tout reste sur votre ordinateur.",
   og="LithoShape3D — vos photos en objets lumineux", skip="Aller au contenu",
   nav=["Aperçu allumé", "Créations", "Comment ça marche", "Atouts", "Nouveautés", "FAQ"], nav_cta="Télécharger", menu="Menu",
-  tagline="Illuminez vos souvenirs", kicker="Pour Windows et Mac", h1="Vos photos, en <em>objets lumineux</em>.",
+  tagline="Illuminez vos souvenirs", anim_alt="Accueil de LithoShape3D 2.0 Aurora : le logo passe de la couleur au noir et blanc, puis en lithophanie qui s'allume", kicker="Pour Windows et Mac", h1="Vos photos, en <em>objets lumineux</em>.",
   lead="LithoShape3D transforme une photo en lithophanie, en sphère ou en horloge, prête à imprimer en 3D. Vous voyez le rendu <strong>allumé</strong> avant même de lancer l'impression.",
   cta1="Télécharger", cta2="Licence : comment faire ?",
   ticks=["Aperçu allumé avant impression", "Calculs en local, pas dans le cloud", "Exports STL et 3MF"],
@@ -82,7 +82,7 @@ TXT = {
   desc="LithoShape3D turns your photos into lithophanes, light spheres and clocks, ready to 3D print. For Windows and Mac. Everything stays on your computer.",
   og="LithoShape3D — your photos as glowing objects", skip="Skip to content",
   nav=["Lit preview", "Creations", "How it works", "Features", "What's new", "FAQ"], nav_cta="Download", menu="Menu",
-  tagline="Illuminate your memories", kicker="For Windows and Mac", h1="Your photos, as <em>glowing objects</em>.",
+  tagline="Illuminate your memories", anim_alt="LithoShape3D 2.0 Aurora home screen: the logo goes from colour to black and white, then becomes a lithophane that lights up", kicker="For Windows and Mac", h1="Your photos, as <em>glowing objects</em>.",
   lead="LithoShape3D turns a photo into a lithophane, a sphere or a clock, ready to 3D print. You see the <strong>lit</strong> result before you even start printing.",
   cta1="Download", cta2="License: how?",
   ticks=["Lit preview before printing", "Runs locally, not in the cloud", "STL and 3MF exports"],
@@ -259,9 +259,8 @@ def page(t):
     <div class="cta"><a class="btn" href="#telecharger">{t["cta1"]}</a><a class="btn ghost" href="#faq">{t["cta2"]}</a></div>
     <ul class="ticks">{ticks}</ul>
   </div>
-  <div class="stage"><div class="halo"></div>
-    <div class="frame">{pic_("avant-eteinte", t["hero_alt_off"], 1100, 1100, "", False)}<div class="lit">{pic_("apres-allumee", t["hero_alt_on"], 1100, 1100)}</div></div>
-    <div class="switch" role="group" aria-label="{t["off"]} / {t["on"]}"><button data-state="off" aria-pressed="true">{t["off"]}</button><button data-state="on" aria-pressed="false">{t["on"]}</button></div>
+  <div class="hero-anim"><div class="halo"></div><div class="win"><div class="tb"><i></i><i></i><i></i><span>LithoShape3D 2.0 Aurora</span></div>
+    <video autoplay muted loop playsinline preload="auto" poster="{P}img/accueil-aurora.jpg" width="1100" height="708" aria-label="{t["anim_alt"]}"><source src="{P}video/accueil-aurora.mp4" type="video/mp4"><source src="{P}video/accueil-aurora.webm" type="video/webm"></video></div>
   </div>
 </div></section>
 <div class="strip"><div class="wrap"><b>{t["strip"]}</b>{chips}</div></div>
